@@ -11,6 +11,18 @@ This is a static academic homepage for a Computer Science PhD student.
 - The visitor map uses ClustrMaps. Replace `REPLACE_WITH_YOUR_CLUSTRMAPS_ID`
   in `index.html` with the `d=` value from your own ClustrMaps embed code.
 
+## Add a Technical Note
+
+Place the PDF in `assets/notes/`. In the `technical-notes` section of
+`index.html`, replace the “No notes posted yet.” paragraph with a link using
+the note's title and exact filename. For example:
+
+```html
+<p><a href="assets/notes/note-title.pdf">Note Title (PDF)</a></p>
+```
+
+Add one paragraph per note and commit each PDF together with its link.
+
 ## Preview
 
 Open `index.html` in a browser. No build step is required.
