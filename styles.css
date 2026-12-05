@@ -277,10 +277,21 @@ h3 {
 
 .timeline,
 .publication-list,
-.project-list,
-.compact-list {
+.project-list {
   display: grid;
   gap: 18px;
+}
+
+.compact-list {
+  display: grid;
+  align-content: start;
+  gap: 14px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.compact-list p {
+  margin: 0;
 }
 
 .timeline article,
@@ -358,7 +369,6 @@ h3 {
 .publication p,
 .project-list p,
 .interest-card p,
-.compact-list p,
 .contact-band p {
   margin: 8px 0 0;
   color: var(--muted);
