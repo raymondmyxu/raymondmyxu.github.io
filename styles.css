@@ -266,6 +266,24 @@ h3 {
   align-self: start;
 }
 
+.compact-section {
+  padding-block: 24px;
+  scroll-margin-top: 80px;
+}
+
+.compact-section .section-heading {
+  position: static;
+}
+
+.compact-section h2 {
+  font-size: 30px;
+}
+
+.compact-section .eyebrow {
+  margin: 4px 0 0;
+  line-height: 1.4;
+}
+
 #research {
   grid-template-columns: minmax(0, 1fr);
   gap: 24px;
@@ -285,8 +303,8 @@ h3 {
 .compact-list {
   display: grid;
   align-content: start;
-  gap: 14px;
-  line-height: 1.5;
+  gap: 6px;
+  line-height: 1.45;
   color: var(--muted);
 }
 
@@ -458,9 +476,18 @@ h3 {
     padding: 52px 0;
   }
 
+  .compact-section {
+    padding-block: 20px;
+    scroll-margin-top: 8rem;
+  }
+
   .section-heading {
     position: static;
     margin-bottom: 24px;
+  }
+
+  .compact-section .section-heading {
+    margin-bottom: 12px;
   }
 
   .contact-band .button {
